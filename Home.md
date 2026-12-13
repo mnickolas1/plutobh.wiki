@@ -15,9 +15,7 @@ upstream PLUTO; what is new is a jet particle type and the problem setup around 
 
 `PARTICLES_JETS` adds Lagrangian particles carrying the jet budget. They are injected at the centre
 of the domain and deposit mass, momentum and energy onto the cells they occupy, reproducing on a
-static mesh the injection the SPH and moving-mesh versions do directly. Deposition is weighted to a
-target neighbour mass, so each particle couples to a comparable amount of gas whatever the local
-resolution.
+static mesh the injection the SPH and moving-mesh versions do directly.
 
 ## Where it lives
 
